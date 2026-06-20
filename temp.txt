@@ -1,0 +1,27 @@
+51:    fun get(key: String, lang: String): String {
+233:fun HawashaMainLayout(viewModel: HawashaViewModel) {
+296:fun HawashaTopBar(language: String, onLanguageToggle: () -> Unit, onNavigateHome: () -> Unit) {
+359:fun HawashaBottomNav(currentRoute: String, language: String, onNavigate: (String) -> Unit) {
+393:fun HomeScreen(viewModel: HawashaViewModel, language: String) {
+1470:fun HeaderStatColumn(
+1510:fun CategoryItemCard(
+1581:fun CropDailyTicker(language: String, onCropSelect: (String) -> Unit) {
+1664:fun MarketScreen(viewModel: HawashaViewModel, language: String) {
+2723:fun listingCard(listing: Listing, language: String, onClick: () -> Unit = {}) {
+3018:fun ExpertsScreen(viewModel: HawashaViewModel, language: String) {
+3976:fun ChatExpertScreen(viewModel: HawashaViewModel, language: String) {
+4565:fun PostAdScreen(viewModel: HawashaViewModel, language: String) {
+4854:fun PromotionRatioCard(
+4890:fun CheckoutScreen(viewModel: HawashaViewModel, language: String) {
+5075:fun PaymentMethodRow(
+5128:fun BillingSuccessScreen(viewModel: HawashaViewModel, language: String) {
+5235:fun MyAdsScreen(viewModel: HawashaViewModel, language: String) {
+5975:fun filterChipMini(selected: Boolean, label: String, onClick: () -> Unit) {
+5990:fun CareersScreen(viewModel: HawashaViewModel, language: String) {
+7294:fun AccountScreen(viewModel: HawashaViewModel, language: String) {
+7815:fun AuthScreen(viewModel: HawashaViewModel, language: String) {
+8228:fun AgroWeatherComponent(viewModel: HawashaViewModel, language: String) {
+8797:fun MetricAgriCard(
+8854:fun OwnerAdminPortalScreen(viewModel: HawashaViewModel, language: String) {
+9510:fun MyProposalsView(viewModel: HawashaViewModel, language: String, proposals: List<JobProposal>) {
+9650:fun ServiceRequestCard(
