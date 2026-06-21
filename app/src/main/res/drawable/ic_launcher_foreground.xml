@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/img_hawasha_app_icon_1781535391692"
+        android:drawable="@drawable/hawasha_brand_logo_1782077444470"
         android:gravity="center" />
 </layer-list>
