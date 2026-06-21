@@ -339,20 +339,13 @@ fun HawashaTopBar(language: String, onLanguageToggle: () -> Unit, onNavigateHome
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.clickable { onNavigateHome() }
             ) {
-                Box(
+                Image(
+                    painter = painterResource(id = R.drawable.img_hawasha_logo_white_1782078283546),
+                    contentDescription = "Logo",
                     modifier = Modifier
                         .size(36.dp)
                         .clip(CircleShape)
-                        .background(GreenPrimary),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Agriculture,
-                        contentDescription = "Logo",
-                        tint = Color.White,
-                        modifier = Modifier.size(20.dp)
-                    )
-                }
+                )
                 Spacer(modifier = Modifier.width(8.dp))
                 Column {
                     Text(
@@ -10116,20 +10109,13 @@ fun AuthScreen(viewModel: HawashaViewModel, language: String) {
         Spacer(modifier = Modifier.height(20.dp))
 
         // Large Premium Branding Logo & Banner
-        Box(
+        Image(
+            painter = painterResource(id = R.drawable.img_hawasha_logo_white_1782078283546),
+            contentDescription = "Hawasha Auth Logo",
             modifier = Modifier
-                .size(76.dp)
-                .clip(RoundedCornerShape(22.dp))
-                .background(GreenPrimary),
-            contentAlignment = Alignment.Center
-        ) {
-            Icon(
-                imageVector = Icons.Default.Smartphone,
-                contentDescription = "Hawasha Auth Logo",
-                tint = Color.White,
-                modifier = Modifier.size(40.dp)
-            )
-        }
+                .size(96.dp)
+                .clip(RoundedCornerShape(24.dp))
+        )
 
         Spacer(modifier = Modifier.height(16.dp))
 

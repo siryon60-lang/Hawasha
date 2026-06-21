@@ -34,9 +34,9 @@ class ExampleUnitTest {
         
         println("Found drawable dir: ${drawableDir.absolutePath}")
         
-        val files = drawableDir.listFiles { _, name -> name.startsWith("hawasha_icon") && name.endsWith(".jpg") }
+        val files = drawableDir.listFiles { _, name -> (name.startsWith("hawasha_icon") || name.startsWith("hawasha_brand_logo") || name.startsWith("img_hawasha_app_icon") || name.startsWith("img_hawasha_logo_white")) && name.endsWith(".jpg") }
         if (files == null || files.isEmpty()) {
-            println("No hawasha_icon jpg files found!")
+            println("No matching hawasha logo jpg files found!")
             return
         }
         
